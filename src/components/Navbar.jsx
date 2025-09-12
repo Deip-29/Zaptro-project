@@ -55,7 +55,7 @@ const Navbar = ({location,getLocation,openDropDown,setopenDropDown}) => {
          <IoCartOutline className='h-7 w-7'/>
          <span className='bg-red-500 px-2 rounded-full absolute -top-3 -right-3 text-white'> {cartItem.length}</span>
          </Link>
-           <div className='hidden md:block'>
+           <div className='block'>
            <SignedOut>
            <SignInButton className=" bg-red-500 text-white px-3 rounded-md cursor-pointer " />
           </SignedOut>
